@@ -1,0 +1,376 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Launchly - Build What's Next</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8faf7;
+    color: #17231f;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    border-bottom: 1px solid #e5ebe6;
+    padding: 20px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #1e7358;
+}
+
+nav a {
+    margin: 0 15px;
+    font-size: 14px;
+}
+
+.nav-btn {
+    background: #1e7358;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 6px;
+}
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 65px 8%;
+    gap: 40px;
+}
+
+.content {
+    max-width: 520px;
+}
+
+.eyebrow {
+    color: #1e7358;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 58px;
+    line-height: 1.15;
+    margin: 22px 0;
+}
+
+h1 span {
+    color: #1e7358;
+}
+
+.description {
+    color: #68756f;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.buttons {
+    margin-top: 28px;
+}
+
+.primary-btn {
+    display: inline-block;
+    background: #1e7358;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 6px;
+    margin-right: 15px;
+}
+
+.secondary-btn {
+    color: #1e7358;
+    font-weight: bold;
+}
+
+.trust {
+    margin-top: 40px;
+    color: #68756f;
+    font-size: 12px;
+}
+
+.visual {
+    width: 430px;
+    padding: 30px;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 15px 40px #00000015;
+}
+
+.visual h2 {
+    font-size: 22px;
+    margin: 22px 0 8px;
+}
+
+.visual p {
+    color: #87938c;
+    font-size: 12px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    font-size: 12px;
+}
+
+.progress {
+    height: 8px;
+    background: #e5eee8;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.progress span {
+    display: block;
+    width: 78%;
+    height: 100%;
+    background: #4b9a76;
+    border-radius: 10px;
+}
+
+.task {
+    padding: 16px 0;
+    border-bottom: 1px solid #edf0ed;
+    font-size: 12px;
+}
+
+.task b {
+    float: right;
+    color: #39845f;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    margin: 20px 8% 70px;
+    padding: 35px;
+    background: white;
+    border: 1px solid #e7eee8;
+    border-radius: 12px;
+}
+
+.feature {
+    flex: 1;
+}
+
+.feature h3 {
+    margin: 12px 0;
+}
+
+.feature p {
+    color: #68756f;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.number {
+    color: #1e7358;
+    font-weight: bold;
+}
+
+.cta {
+    text-align: center;
+    background: #eaf3ed;
+    padding: 65px 20px;
+}
+
+.cta h2 {
+    font-size: 30px;
+    margin: 15px 0 25px;
+}
+
+footer {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #68756f;
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    h1 {
+        font-size: 43px;
+    }
+
+    .visual {
+        width: 100%;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="navbar">
+        <div class="logo">✦ launchly</div>
+
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#contact" class="nav-btn">Get Started ↗</a>
+    </div>
+</header>
+
+<section class="hero">
+
+    <div class="content">
+        <p class="eyebrow">YOUR NEXT BIG IDEA STARTS HERE</p>
+
+        <h1>
+            Build what's next.<br>
+            <span>Start today.</span>
+        </h1>
+
+        <p class="description">
+            A simple space for ambitious ideas to grow.
+            Plan smarter, bring your team together, and
+            turn your next big idea into something real.
+        </p>
+
+        <div class="buttons">
+            <a href="#contact" class="primary-btn">
+                Start your journey →
+            </a>
+
+            <a href="#features" class="secondary-btn">
+                Explore features ↗
+            </a>
+        </div>
+
+        <p class="trust">
+            ★ Made for people who build<br>
+            Ideas are better when shared.
+        </p>
+    </div>
+
+    <div class="visual">
+        <p>YOUR WORKSPACE &nbsp;&nbsp; ● LIVE</p>
+
+        <h2>Project overview</h2>
+
+        <p>A little progress every day.</p>
+
+        <div class="progress-info">
+            <span>Launch readiness</span>
+            <b>78%</b>
+        </div>
+
+        <div class="progress">
+            <span></span>
+        </div>
+
+        <div class="task">
+            ✓ Define your big idea
+            <b>Done</b>
+        </div>
+
+        <div class="task">
+            ✓ Bring your team together
+            <b>Done</b>
+        </div>
+
+        <div class="task">
+            ◯ Prepare for launch
+            <b>In progress</b>
+        </div>
+
+        <p style="margin-top:20px;">
+            ✦ Small steps. Big momentum.
+        </p>
+    </div>
+
+</section>
+
+<section class="features" id="features">
+
+    <div class="feature">
+        <span class="number">01</span>
+        <h3>Think clearly</h3>
+        <p>Give every idea a place to take shape.</p>
+    </div>
+
+    <div class="feature">
+        <span class="number">02</span>
+        <h3>Work together</h3>
+        <p>Keep your people and plans connected.</p>
+    </div>
+
+    <div class="feature">
+        <span class="number">03</span>
+        <h3>Make it happen</h3>
+        <p>Turn daily progress into real momentum.</p>
+    </div>
+
+</section>
+
+<section class="cta" id="about">
+    <p class="eyebrow">READY WHEN YOU ARE</p>
+
+    <h2>Your idea deserves a beginning.</h2>
+
+    <a href="#contact" class="primary-btn">
+        Let's get started →
+    </a>
+</section>
+
+<footer id="contact">
+    <div class="logo">✦ launchly</div>
+    <p>© 2026 Launchly. Made for what comes next.</p>
+</footer>
+
+</body>
+</html>
